@@ -37,10 +37,10 @@ TASK-MANAGER is a full-stack task management web application built using the MER
 ## Live Demo
 
 Frontend:
-[https://your-frontend-url](https://github.com/kalyani1801/TASK-MANAGER/tree/main/backend)
+https://task-manager-self-five-42.vercel.app/
 
 Backend:
-https://your-backend-url
+[https://your-backend-url](https://task-manager-backend-gxdv.onrender.com)
 
 ## Screenshots
 
