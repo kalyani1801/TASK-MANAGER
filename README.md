@@ -44,14 +44,17 @@ https://your-backend-url
 
 ## Screenshots
 
+### Registration Page
+<img width="1887" height="865" alt="Screenshot 2026-06-30 000139" src="https://github.com/user-attachments/assets/e890e44a-e470-4e4e-97a0-c1e4c1c68ede" />
+
 ### Login Page
-![Login](screenshots/login.png)
+<img width="1893" height="863" alt="Screenshot 2026-06-30 000239" src="https://github.com/user-attachments/assets/06340f94-eaed-45de-80fe-898eb29c42e5" />
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+<img width="1883" height="860" alt="Screenshot 2026-06-30 000713" src="https://github.com/user-attachments/assets/0300a723-b57b-4a11-92e4-95a1b5786302" />
 
 ### Task Management
-![Tasks](screenshots/tasks.png)
+<img width="1891" height="863" alt="Screenshot 2026-06-30 000417" src="https://github.com/user-attachments/assets/12ebef9a-77f3-4b26-bd75-5e2dade11792" />
 
 ## Installation & Usage
 
